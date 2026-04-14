@@ -62,7 +62,7 @@ Then invoke with `/place-hooks` in any Claude Code session.
 
 ## Works well with
 
-- [founder-voice-ghostwriter](https://github.com/nicoles/founder-voice-ghostwriter) -- after picking a hook, hand off to the ghostwriter for the full post
+- [founder-voice-ghostwriter](https://github.com/BayramAnnakov/founder-voice-ghostwriter) -- after picking a hook, hand off to the ghostwriter for the full post
 - Any Claude Code writing workflow -- the skill references your existing voice and anti-pattern instructions if available
 
 ## Credits
